@@ -1,0 +1,57 @@
+Projet : Test project (DiscoCircle)
+Date   : 2025-08-13 22:52:18
+==================================================
+Installing circle...
+Collecting circle
+  Using cached circle-1.1.zip (1.8 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: circle
+  Building wheel for circle (pyproject.toml): started
+  Building wheel for circle (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Ã— Building wheel for circle (pyproject.toml) did not run successfully.
+  â”‚ exit code: 1
+  â•°â”€> [1 lines of output]
+      error: command 'cl.exe' failed: None
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for circle
+Failed to build circle
+error: failed-wheel-build-for-install
+
+Ã— Failed to build installable wheels for some pyproject.toml based projects
+â•°â”€> circle
+Error : Impossible to install circle -> Module ignored !
+
+Spec file detected : C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle).spec
+Command : C:\Python312\python.exe -m PyInstaller C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle).spec --distpath C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)
+185 INFO: PyInstaller: 6.15.0, contrib hooks: 2025.8
+185 INFO: Python: 3.12.10
+210 INFO: Platform: Windows-10-10.0.19045-SP0
+210 INFO: Python environment: C:\Python312
+213 INFO: Module search paths (PYTHONPATH):
+['C:\\Middle school\\Matieres 12 025\\Python 12 025\\Test project '
+ '(DiscoCircle)',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Executioner',
+ 'C:\\Python312\\python312.zip',
+ 'C:\\Python312\\DLLs',
+ 'C:\\Python312\\Lib',
+ 'C:\\Python312',
+ 'C:\\Python312\\Lib\\site-packages',
+ 'C:\\Python312\\Lib\\site-packages\\setuptools\\_vendor',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Test project '
+ '(DiscoCircle)']
+pygame-ce 2.5.5 (SDL 2.32.6, Python 3.12.10)
+739 INFO: checking Analysis
+781 INFO: checking PYZ
+813 INFO: checking PKG
+819 INFO: Bootloader C:\Python312\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+819 INFO: checking EXE
+821 INFO: Build complete! The results are available in: C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)

@@ -1,0 +1,114 @@
+Projet : Executioner
+Date   : 2025-08-13 22:56:43
+==================================================
+Command : C:\Python312\python.exe -m PyInstaller --onefile --noconsole --specpath build --distpath C:\Middle school\Matieres 12 025\Python 12 025\Executioner --icon=C:\Middle school\Matieres 12 025\Python 12 025\Executioner\images\icon.ico C:\Middle school\Matieres 12 025\Python 12 025\Executioner\main.py --name Executioner
+186 INFO: PyInstaller: 6.15.0, contrib hooks: 2025.8
+186 INFO: Python: 3.12.10
+209 INFO: Platform: Windows-10-10.0.19045-SP0
+209 INFO: Python environment: C:\Python312
+210 INFO: wrote build\Executioner.spec
+214 INFO: Module search paths (PYTHONPATH):
+['C:\\Middle school\\Matieres 12 025\\Python 12 025\\Executioner',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Executioner',
+ 'C:\\Python312\\python312.zip',
+ 'C:\\Python312\\DLLs',
+ 'C:\\Python312\\Lib',
+ 'C:\\Python312',
+ 'C:\\Python312\\Lib\\site-packages',
+ 'C:\\Python312\\Lib\\site-packages\\setuptools\\_vendor',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Executioner']
+pygame-ce 2.5.5 (SDL 2.32.6, Python 3.12.10)
+727 INFO: checking Analysis
+727 INFO: Building Analysis because Analysis-00.toc is non existent
+727 INFO: Running Analysis Analysis-00.toc
+727 INFO: Target bytecode optimization level: 0
+727 INFO: Initializing module dependency graph...
+728 INFO: Initializing module graph hook caches...
+741 INFO: Analyzing modules for base_library.zip ...
+1985 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+3333 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+4140 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+4450 INFO: Caching module dependency graph...
+4484 INFO: Looking for Python shared library...
+4493 INFO: Using Python shared library: C:\Python312\python312.dll
+4493 INFO: Analyzing C:\Middle school\Matieres 12 025\Python 12 025\Executioner\main.py
+4505 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+4518 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+4805 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+4969 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+5088 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+5520 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+5945 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+6105 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+6245 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+6439 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+7125 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+7245 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+8244 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8245 INFO: SetuptoolsInfo: initializing cached setuptools info...
+11748 INFO: Setuptools: 'typing_extensions' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.typing_extensions'!
+11753 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+11762 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11786 INFO: Processing pre-safe-import-module hook 'hook-jaraco.functools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11786 INFO: Setuptools: 'jaraco.functools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.functools'!
+11794 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11794 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+11954 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12071 INFO: Processing pre-safe-import-module hook 'hook-jaraco.text.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12072 INFO: Setuptools: 'jaraco.text' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.text'!
+12080 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+12082 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12083 INFO: Processing pre-safe-import-module hook 'hook-jaraco.context.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12083 INFO: Setuptools: 'jaraco.context' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.context'!
+12091 INFO: Processing pre-safe-import-module hook 'hook-backports.tarfile.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12092 INFO: Setuptools: 'backports.tarfile' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.backports.tarfile'!
+12168 INFO: Processing standard module hook 'hook-backports.py' from 'C:\\Python312\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12231 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12232 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+12251 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+12253 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12253 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+12467 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12467 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+12856 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12857 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+13484 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Python312\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+13829 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+14407 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+15130 INFO: Processing module hooks (post-graph stage)...
+15725 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+16019 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+16032 INFO: Performing binary vs. data reclassification (937 entries)
+21165 INFO: Looking for ctypes DLLs
+21188 INFO: Analyzing run-time hooks ...
+21193 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21195 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21196 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21199 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21200 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21240 INFO: Creating base_library.zip...
+21308 INFO: Looking for dynamic libraries
+21795 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Python312\\Lib\\site-packages\\numpy.libs']
+21795 INFO: Extra DLL search directories (PATH): []
+22592 INFO: Warnings written to C:\Middle school\Matieres 12 025\Python 12 025\Executioner\build\Executioner\warn-Executioner.txt
+22651 INFO: Graph cross-reference written to C:\Middle school\Matieres 12 025\Python 12 025\Executioner\build\Executioner\xref-Executioner.html
+22684 INFO: checking PYZ
+22684 INFO: Building PYZ because PYZ-00.toc is non existent
+22684 INFO: Building PYZ (ZlibArchive) C:\Middle school\Matieres 12 025\Python 12 025\Executioner\build\Executioner\PYZ-00.pyz
+23618 INFO: Building PYZ (ZlibArchive) C:\Middle school\Matieres 12 025\Python 12 025\Executioner\build\Executioner\PYZ-00.pyz completed successfully.
+23679 INFO: checking PKG
+23679 INFO: Building PKG because PKG-00.toc is non existent
+23679 INFO: Building PKG (CArchive) Executioner.pkg
+30519 INFO: Building PKG (CArchive) Executioner.pkg completed successfully.
+30543 INFO: Bootloader C:\Python312\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+30543 INFO: checking EXE
+30543 INFO: Building EXE because EXE-00.toc is non existent
+30543 INFO: Building EXE from EXE-00.toc
+30543 INFO: Copying bootloader EXE to C:\Middle school\Matieres 12 025\Python 12 025\Executioner\Executioner.exe
+30548 INFO: Copying icon to EXE
+30555 INFO: Copying 0 resources to EXE
+30555 INFO: Embedding manifest in EXE
+30560 INFO: Appending PKG archive to EXE
+30587 INFO: Fixing EXE headers
+30749 INFO: Building EXE from EXE-00.toc completed successfully.
+30803 INFO: Build complete! The results are available in: C:\Middle school\Matieres 12 025\Python 12 025\Executioner

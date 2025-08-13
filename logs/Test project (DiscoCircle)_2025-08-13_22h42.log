@@ -1,0 +1,140 @@
+Projet : Test project (DiscoCircle)
+Date   : 2025-08-13 22:42:13
+==================================================
+
+Deleting current project executable...
+Installing circle...
+Collecting circle
+  Using cached circle-1.1.zip (1.8 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: circle
+  Building wheel for circle (pyproject.toml): started
+  Building wheel for circle (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Ã— Building wheel for circle (pyproject.toml) did not run successfully.
+  â”‚ exit code: 1
+  â•°â”€> [1 lines of output]
+      error: command 'cl.exe' failed: None
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for circle
+Failed to build circle
+error: failed-wheel-build-for-install
+
+Ã— Failed to build installable wheels for some pyproject.toml based projects
+â•°â”€> circle
+Error : Impossible to install circle -> Module ignored !
+
+Command : C:\Python312\python.exe -m PyInstaller --onefile --noconsole --specpath build --distpath C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle) --icon=C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\images\cercle.ico C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\main.py --name Test project (DiscoCircle)
+200 INFO: PyInstaller: 6.15.0, contrib hooks: 2025.8
+200 INFO: Python: 3.12.10
+222 INFO: Platform: Windows-10-10.0.19045-SP0
+222 INFO: Python environment: C:\Python312
+222 INFO: wrote build\Test project (DiscoCircle).spec
+233 INFO: Module search paths (PYTHONPATH):
+['C:\\Middle school\\Matieres 12 025\\Python 12 025\\Test project '
+ '(DiscoCircle)',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Executioner',
+ 'C:\\Python312\\python312.zip',
+ 'C:\\Python312\\DLLs',
+ 'C:\\Python312\\Lib',
+ 'C:\\Python312',
+ 'C:\\Python312\\Lib\\site-packages',
+ 'C:\\Python312\\Lib\\site-packages\\setuptools\\_vendor',
+ 'C:\\Middle school\\Matieres 12 025\\Python 12 025\\Test project '
+ '(DiscoCircle)']
+pygame-ce 2.5.5 (SDL 2.32.6, Python 3.12.10)
+811 INFO: checking Analysis
+811 INFO: Building Analysis because Analysis-00.toc is non existent
+811 INFO: Running Analysis Analysis-00.toc
+811 INFO: Target bytecode optimization level: 0
+811 INFO: Initializing module dependency graph...
+812 INFO: Initializing module graph hook caches...
+840 INFO: Analyzing modules for base_library.zip ...
+2029 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+3380 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+4526 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+4885 INFO: Caching module dependency graph...
+4921 INFO: Looking for Python shared library...
+4933 INFO: Using Python shared library: C:\Python312\python312.dll
+4933 INFO: Analyzing C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\main.py
+4951 INFO: Processing standard module hook 'hook-pygame.py' from 'C:\\Python312\\Lib\\site-packages\\pygame\\__pyinstaller'
+pygame-ce 2.5.5 (SDL 2.32.6, Python 3.12.10)
+5099 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+5180 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+5181 INFO: SetuptoolsInfo: initializing cached setuptools info...
+8960 INFO: Setuptools: 'typing_extensions' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.typing_extensions'!
+8969 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+8981 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9020 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+9028 INFO: Processing pre-safe-import-module hook 'hook-jaraco.functools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9028 INFO: Setuptools: 'jaraco.functools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.functools'!
+9035 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9036 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+9231 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9327 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+9407 INFO: Processing pre-safe-import-module hook 'hook-jaraco.text.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9407 INFO: Setuptools: 'jaraco.text' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.text'!
+9416 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+9417 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9419 INFO: Processing pre-safe-import-module hook 'hook-jaraco.context.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9419 INFO: Setuptools: 'jaraco.context' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.context'!
+9847 INFO: Processing pre-safe-import-module hook 'hook-backports.tarfile.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9847 INFO: Setuptools: 'backports.tarfile' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.backports.tarfile'!
+10082 INFO: Processing standard module hook 'hook-backports.py' from 'C:\\Python312\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+10165 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10165 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+10186 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+10188 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10188 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+10406 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10407 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+10801 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10802 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+11159 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+11639 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+11817 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+11914 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks'
+14149 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Python312\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+14461 INFO: Processing module hooks (post-graph stage)...
+14664 INFO: Performing binary vs. data reclassification (32 entries)
+14698 INFO: Looking for ctypes DLLs
+14721 INFO: Analyzing run-time hooks ...
+14724 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14726 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14727 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14729 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Python312\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14739 INFO: Creating base_library.zip...
+14794 INFO: Looking for dynamic libraries
+pygame-ce 2.5.5 (SDL 2.32.6, Python 3.12.10)
+15457 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Python312\\Lib\\site-packages\\pygame', 'C:\\Python312\\Lib\\site-packages\\numpy.libs']
+15457 INFO: Extra DLL search directories (PATH): []
+16456 INFO: Warnings written to C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle)\warn-Test project (DiscoCircle).txt
+16511 INFO: Graph cross-reference written to C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle)\xref-Test project (DiscoCircle).html
+16535 INFO: checking PYZ
+16535 INFO: Building PYZ because PYZ-00.toc is non existent
+16535 INFO: Building PYZ (ZlibArchive) C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle)\PYZ-00.pyz
+17322 INFO: Building PYZ (ZlibArchive) C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\build\Test project (DiscoCircle)\PYZ-00.pyz completed successfully.
+17355 INFO: checking PKG
+17355 INFO: Building PKG because PKG-00.toc is non existent
+17355 INFO: Building PKG (CArchive) Test project (DiscoCircle).pkg
+23846 INFO: Building PKG (CArchive) Test project (DiscoCircle).pkg completed successfully.
+23849 INFO: Bootloader C:\Python312\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+23849 INFO: checking EXE
+23850 INFO: Building EXE because EXE-00.toc is non existent
+23850 INFO: Building EXE from EXE-00.toc
+23850 INFO: Copying bootloader EXE to C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)\Test project (DiscoCircle).exe
+23910 INFO: Copying icon to EXE
+23955 INFO: Copying 0 resources to EXE
+23955 INFO: Embedding manifest in EXE
+23994 INFO: Appending PKG archive to EXE
+24088 INFO: Fixing EXE headers
+25774 INFO: Building EXE from EXE-00.toc completed successfully.
+25778 INFO: Build complete! The results are available in: C:\Middle school\Matieres 12 025\Python 12 025\Test project (DiscoCircle)
